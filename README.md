@@ -15,7 +15,7 @@ name:       Areeba Shehzadi
 role:       Computer Science Student
 degree:     BS Computer Science (2024 – 2028)
 institute:  Institute of Space Technology (IST), Islamabad
-interests:  [Artificial Intelligence, C++, Web Development, Software Development]
+interests:  [Artificial Intelligence, App Development, Web Development, Software Development]
 status:     Open to internships, collaborations & learning opportunities ✨
 ```
 
