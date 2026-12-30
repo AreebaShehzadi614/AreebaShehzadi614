@@ -1,170 +1,159 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090E1A,50:312E81,100:2563EB&text=AREEBA%20SHEHZADI&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20CS%20Student&descSize=17&descAlignY=65&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:FCE4EC,50:E1BEE7,100:D8B4E2&height=220&section=header&text=AREEBA%20SHEHZADI&fontSize=48&fontColor=573B57&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Creator%20%7C%20Innovator&descAlignY=62&descSize=17"/>
+
+### ♡ Coding Dreams Into Reality ♡
+
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&pause=1200&color=C27BA0&center=true&vCenter=true&width=650&lines=Flutter+Developer+%F0%9F%92%97;AI+%26+Machine+Learning+Enthusiast;Creative+Problem+Solver;Building+Beautiful+Digital+Experiences"/>
 
 <br/>
 
-### `Building Intelligent Solutions. Creating Real Impact.`
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Flutter+%26+Mobile+App+Developer;AI+%26+Machine+Learning+Enthusiast;Creative+Problem+Solver;Turning+Ideas+Into+Technology" />
-</p>
-
 <a href="https://github.com/AreebaShehzadi614">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-My_Profile-C27BA0?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Focus-AI%20%26%20Software%20Development-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Status-Always%20Learning-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Currently-Learning-E1BEE7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Passion-Innovation-F8BBD0?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ◈ ABOUT ME
+## 🌷 A LITTLE ABOUT ME
 
-<img align="right" width="145" src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"/>
+Hello! I'm **Areeba Shehzadi**, a Computer Science undergraduate who loves technology, creativity and turning innovative ideas into reality.
 
-Hey! I'm **Areeba**, a Computer Science student passionate about technology, innovation and software development.
+🎀 Exploring Flutter & Android Development
 
-I enjoy transforming ideas into functional applications, experimenting with emerging technologies and developing solutions to real-world problems.
+💻 Working with C++, Python, Dart & JavaScript
 
-- 🎓 Computer Science Undergraduate
-- 📱 Flutter & Android Development
-- 🤖 Artificial Intelligence & Computer Vision
-- 🌐 Web & Backend Development
-- 🧩 Data Structures & Problem Solving
-- 🚀 Interested in building impactful software products
+🤖 Interested in AI, Machine Learning & Computer Vision
 
-<br clear="right"/>
+🌐 Exploring modern Web Development
+
+✨ Building projects that combine creativity and technology.
 
 ---
 
-## ◈ TECH STACK & EXPERTISE
+## 🦢 MY TECH UNIVERSE
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
+**♡ LANGUAGES ♡**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,dart,js,java&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,dart,js,java&theme=light"/>
 
-**MOBILE & AI DEVELOPMENT**
+**♡ MOBILE & AI ♡**
 
-<img src="https://skillicons.dev/icons?i=flutter,firebase,tensorflow,androidstudio&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=flutter,firebase,tensorflow,androidstudio&theme=light"/>
 
-**WEB DEVELOPMENT**
+**♡ WEB DEVELOPMENT ♡**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs&theme=light"/>
 
-**DATABASES & DEVELOPMENT TOOLS**
+**♡ TOOLS & DATABASES ♡**
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode&theme=light"/>
 
 </div>
 
 ---
 
-## ◈ FEATURED PROJECTS
+## 💗 PROJECTS I'VE CREATED
 
-### 🚀 SYNAPSE X
+### ✨ SYNAPSE X
 **AI-Powered Road Intelligence Platform**
 
-`Flutter` `Dart` `YOLO11n` `TensorFlow Lite` `Firebase` `OpenStreetMap`
+`Flutter` `YOLO11n` `TensorFlow Lite` `Firebase`
 
-An intelligent mobile platform designed to identify road damage and improve road safety.
+An intelligent road safety application featuring AI-based road damage detection, GPS hazard mapping, real-time camera scanning and risk-based alerts.
 
-- AI-powered road damage detection.
-- Real-time camera-based scanning.
-- GPS-based hazard mapping.
-- Risk-based alerts and safer route exploration.
-- Offline-first application architecture.
-
-### 🆘 RESCUEVERSE
-**Interactive 3D Disaster Rescue Simulation**
+### 🦋 RESCUEVERSE
+**3D Disaster Rescue Simulation**
 
 `Python` `Ursina` `HCI` `Computer Graphics`
 
-An interactive 3D simulation featuring disaster environments, rescue objectives, animations, collision handling and user interaction.
+An interactive 3D disaster environment with rescue missions, animations, collisions and user interaction.
 
-### 🛡️ FRAUD SHIELD
-**Web-Based Fraud Reporting Platform**
+### 🌸 FRAUD SHIELD
+**Fraud Reporting Web Platform**
 
 `HTML` `CSS` `JavaScript` `MongoDB`
 
-A web application focused on fraud reporting, suspicious activity records and data management.
+A web-based platform for fraud reporting and suspicious activity management.
 
 ### 🎬 MOVIE RECOMMENDATION SYSTEM
 
 `Python` `AI` `Machine Learning`
 
-A recommendation project exploring intelligent movie suggestions using recommendation techniques.
+A movie recommendation project using intelligent recommendation techniques.
 
 ### ✈️ AIRLINE RESERVATION SYSTEM
 
 `Oracle Database` `HTML` `CSS` `JavaScript`
 
-A database-oriented project for airline reservations and booking management.
+A database-oriented airline booking and reservation management project.
 
-### 🧠 SMART LEARNING PATH
+### 📚 SMART LEARNING PATH
 
 `C++` `Data Structures`
 
-An academic project exploring structured learning paths and data structure concepts.
+An academic project exploring structured learning paths and data structures.
 
 ---
 
-## ◈ GITHUB ANALYTICS
+## 📊 MY GITHUB JOURNEY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AreebaShehzadi614&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=38BDF8&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AreebaShehzadi614&show_icons=true&theme=rose_pine&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AreebaShehzadi614&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AreebaShehzadi614&layout=compact&theme=rose_pine&hide_border=true"/>
 
-<br/>
+<br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=AreebaShehzadi614&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=AreebaShehzadi614&theme=rose-pine&hide_border=true"/>
 
 </div>
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
+## 🌷 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AreebaShehzadi614&bg_color=0D1117&color=818CF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AreebaShehzadi614&bg_color=fff5f8&color=AD6B91&line=C58BB0&point=8D5A82&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## ◈ CURRENTLY EXPLORING
+## 🎀 DREAM • DESIGN • DEVELOP
 
-| Area | Focus |
-|---|---|
-| 📱 Mobile Development | Advanced Flutter |
-| 🤖 Artificial Intelligence | Computer Vision & ML |
-| 🌐 Web Development | React & Node.js |
-| 🧠 Computer Science | Algorithms & Data Structures |
-| ☁️ Backend | Firebase & Database Systems |
+Currently growing my skills in:
+
+- Advanced Flutter Development
+- Artificial Intelligence & Computer Vision
+- Full-Stack Web Development
+- Software Engineering
+- Data Structures & Algorithms
 
 ---
 
-## ◈ LET'S CONNECT
-
 <div align="center">
 
-**Have an interesting idea? Let's build something amazing!**
+### ♡ LET'S CONNECT ♡
 
 <a href="https://github.com/AreebaShehzadi614">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-My%20Profile-C27BA0?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### `CODE. CREATE. INNOVATE.`
+*Creating something beautiful, one line of code at a time.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:090E1A&height=110&section=footer"/>
+### ✧ Stay curious. Keep creating. Keep growing. ✧
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCE4EC,50:E1BEE7,100:D8B4E2&height=120&section=footer"/>
 
 </div>
